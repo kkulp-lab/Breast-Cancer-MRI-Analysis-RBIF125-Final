@@ -1,0 +1,19 @@
+name: breast-cancer-mri
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13
+  - pip
+  - jupyterlab
+  - pip:
+      - pandas==2.2.3
+      - numpy==2.4.6
+      - matplotlib==3.10.0
+      - openpyxl==3.1.5
+      - scikit-learn==1.6.1
+      - tensorflow==2.22.0
+      - keras==3.15.1
+      - pydicom==3.0.2
+      - idc-index==0.14.0
+      - joblib==1.6.0
+      - tqdm==4.67.3
